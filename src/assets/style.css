@@ -1,0 +1,142 @@
+:root {
+  --bg: #0e0e12;
+  --card: #1b1b23;
+  --accent: #3b22da;
+  --text: #f1f1f1;
+  --muted: #aaa;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: var(--card);
+  padding: 1rem 2rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+h1, h2 {
+  color: var(--accent);
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Formulario */
+#form-section {
+  background: var(--card);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+input, select, textarea, button {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 5px;
+  border: none;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+button {
+  background: var(--accent);
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #00cc77;
+}
+
+/* Buscador */
+#search-section {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+#search {
+  width: 80%;
+  max-width: 400px;
+  padding: 0.7rem;
+  border-radius: 30px;
+  border: none;
+}
+
+/* Tarjetas horizontales */
+.review-card {
+  background: var(--card);
+  border-left: 5px solid var(--accent);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s;
+}
+
+.review-card:hover {
+  transform: translateY(-2px);
+}
+
+.review-info {
+  flex: 1;
+}
+
+.review-info h3 {
+  margin: 0;
+  color: var(--accent);
+}
+
+.review-info p {
+  margin: 0.3rem 0;
+  color: var(--text);
+}
+
+.review-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.review-actions button {
+  background: none;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.review-actions button:hover {
+  background: var(--accent);
+  color: #000;
+}
